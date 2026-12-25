@@ -9,6 +9,9 @@ end
 map("", "<Space>", "<Nop>", opts)
 vim.g.mapleader = " "
 
+-- Restart neovim
+map('n', '<leader>qr', '<cmd>restart<cr>', opts)
+
 --plugin specific
 map('n', '<leader>il', '<cmd>Lazy<cr>', opts)
 map('n', '<leader>im', '<cmd>Mason<cr>', opts)
