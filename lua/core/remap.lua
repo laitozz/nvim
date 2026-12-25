@@ -20,6 +20,11 @@ map('n', '<leader>im', '<cmd>Mason<cr>', opts)
 map('i', '<C-BS>', '<C-w>', opts)
 map('i', '<M-BS>', '<C-w>', opts)
 
+-- Insert a semicolon at the end of the current statement, keeping the cursor
+map('i', '<M-;>', function()
+	require('util.semicolon').insert()
+end, desc('Insert semicolon at end of statement'))
+
 --Buffer navigation
 map('n', '<M-a>', '<C-^>', opts)
 
